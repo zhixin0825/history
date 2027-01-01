@@ -39,4 +39,4 @@
 - 永初元年、二年可对照本仓的 [420 年页](ce-0420.md)、[421 年页](ce-0421.md)。
 - 422 年可接读永初三年原文。该年自 PDF 第 65 页起，下一年景平元年见第 81 页。沈林子卒及附传由第 68 页读起。[永初三年原页](https://archive.org/download/02079464.cn/02079464.cn.pdf#page=65) · [沈林子卒](https://archive.org/download/02079464.cn/02079464.cn.pdf#page=68)
 
-[返回《资治通鉴补》卷次目录](../README.md#tongjian-bu)
+[422–500 年原文入口](../README.md#tongjian-bu-422-500) · [续读至 959 年](../README.md#tongjian-bu-late) · [返回《资治通鉴补》卷次目录](../README.md#tongjian-bu)
