@@ -6,7 +6,7 @@
 
 ## 世纪目录
 
-下表是已有逐事白话年页的目录，最后一张为 [423 年](ce-0401-0500/ce-0423.md)。[从 422 年接读严补至 959 年](#tongjian-bu-late)
+下表是已有逐事白话年页的目录，最后一张为 [424 年](ce-0401-0500/ce-0424.md)。[从 422 年接读严补至 959 年](#tongjian-bu-late)
 
 | 世纪范围 | 已有年份页 | 阅读入口 |
 |---|---:|---|
@@ -23,8 +23,8 @@
 | 公元101—200年 | 100 | [打开本世纪](ce-0101-0200/README.md) |
 | 公元201—300年 | 100 | [打开本世纪](ce-0201-0300/README.md) |
 | 公元301—400年 | 100 | [打开本世纪](ce-0301-0400/README.md) |
-| 公元401—500年 | 23 | [打开本世纪](ce-0401-0500/README.md) |
-| **合计** | **1224** | 年份页 |
+| 公元401—500年 | 24 | [打开本世纪](ce-0401-0500/README.md) |
+| **合计** | **1225** | 年份页 |
 
 同一年只使用一张年页。不能确年的材料见相应时期页。
 
@@ -32,7 +32,7 @@
 
 ## 《资治通鉴补》编年对读
 
-严衍《资治通鉴补》从公元前403年记到公元959年。现有年页中有 825 页在这个范围内。查年可先读原有白话与同号引文，再按原书卷次翻查严补。未确年的材料仍见对应的时期页。[思补楼本总目录](https://archive.org/download/02079398.cn/02079398.cn.pdf#page=69)
+严衍《资治通鉴补》从公元前403年记到公元959年。现有年页中有 826 页在这个范围内。查年可先读原有白话与同号引文，再按原书卷次翻查严补。未确年的材料仍见对应的时期页。[思补楼本总目录](https://archive.org/download/02079398.cn/02079398.cn.pdf#page=69)
 
 | 年份 | 本仓年页或史书 | 严补原书 |
 |---|---|---|
@@ -40,12 +40,13 @@
 | 420、421 年，刘宋永初元年、二年 | [420 年](ce-0401-0500/ce-0420.md) · [421 年](ce-0401-0500/ce-0421.md) | [卷一百一十九《宋纪一》卷首](https://archive.org/download/02079464.cn/02079464.cn.pdf#page=50) |
 | 422 年，刘宋永初三年 | [422 年页](ce-0401-0500/ce-0422.md) | [永初三年，PDF 第 65 至 80 页](https://archive.org/download/02079464.cn/02079464.cn.pdf#page=65) · [沈林子卒，PDF 第 68 页](https://archive.org/download/02079464.cn/02079464.cn.pdf#page=68) |
 | 423 年，刘宋景平元年 | [423 年页](ce-0401-0500/ce-0423.md) | [景平元年，PDF 第 81 至 96 页](https://archive.org/download/02079464.cn/02079464.cn.pdf#page=81) |
+| 424 年，刘宋景平二年、元嘉元年 | [424 年页](ce-0401-0500/ce-0424.md) | [景平二年，PDF 第 2 页](https://archive.org/download/02079465.cn/02079465.cn.pdf#page=2) · [元嘉元年，PDF 第 11 页](https://archive.org/download/02079465.cn/02079465.cn.pdf#page=11) |
 
 <a id="tongjian-bu-late"></a>
 
 ## 公元 422–959 年原文入口
 
-已有逐事白话年页排到 [423 年](ce-0401-0500/ce-0423.md)。自 424 年起可按下表接读《资治通鉴补》，一直读到后周显德六年（959）。
+已有逐事白话年页排到 [424 年](ce-0401-0500/ce-0424.md)。自 425 年起可按下表接读《资治通鉴补》，一直读到后周显德六年（959）。
 
 [422–500 年](#tongjian-bu-422-500) · [501–600 年](#tongjian-bu-501-600) · [601–700 年](#tongjian-bu-601-700) · [701–800 年](#tongjian-bu-701-800) · [801–900 年](#tongjian-bu-801-900) · [901–959 年](#tongjian-bu-901-959)
 
@@ -61,7 +62,7 @@
 
 | 年段 | 读正文影印 | 由原书目录查卷 |
 |---|---|---|
-| 422–429 | [422](https://archive.org/download/02079464.cn/02079464.cn.pdf#page=65) · [423](https://archive.org/download/02079464.cn/02079464.cn.pdf#page=81) · [424](https://archive.org/download/02079465.cn/02079465.cn.pdf#page=2) · [425](https://archive.org/download/02079465.cn/02079465.cn.pdf#page=2) · [426](https://archive.org/download/02079465.cn/02079465.cn.pdf#page=2) · [427](https://archive.org/download/02079465.cn/02079465.cn.pdf#page=2) · [428](https://archive.org/details/02079465.cn) · [429](https://archive.org/details/02079465.cn) | — |
+| 422–429 | [422](https://archive.org/download/02079464.cn/02079464.cn.pdf#page=65) · [423](https://archive.org/download/02079464.cn/02079464.cn.pdf#page=81) · [424](https://archive.org/download/02079465.cn/02079465.cn.pdf#page=2) · [425](https://archive.org/download/02079465.cn/02079465.cn.pdf#page=16) · [426](https://archive.org/download/02079465.cn/02079465.cn.pdf#page=2) · [427](https://archive.org/download/02079465.cn/02079465.cn.pdf#page=2) · [428](https://archive.org/details/02079465.cn) · [429](https://archive.org/details/02079465.cn) | — |
 | 430–439 | [430](https://archive.org/details/02079465.cn) · [431](https://archive.org/download/02079466.cn/02079466.cn.pdf#page=2) · [432](https://archive.org/download/02079466.cn/02079466.cn.pdf#page=2) · [433](https://archive.org/download/02079466.cn/02079466.cn.pdf#page=2) · [434](https://archive.org/download/02079466.cn/02079466.cn.pdf#page=2) · [435](https://archive.org/download/02079466.cn/02079466.cn.pdf#page=2) · [436](https://archive.org/details/02079466.cn) · [437](https://archive.org/details/02079466.cn) · [438](https://archive.org/details/02079466.cn) · [439](https://archive.org/details/02079466.cn) | — |
 | 440–449 | [440](https://archive.org/details/02079466.cn) · [441](https://archive.org/details/02079466.cn) · [442](https://archive.org/download/02079467.cn/02079467.cn.pdf#page=2) · [443](https://archive.org/download/02079467.cn/02079467.cn.pdf#page=2) · [444](https://archive.org/download/02079467.cn/02079467.cn.pdf#page=2) · [445](https://archive.org/download/02079467.cn/02079467.cn.pdf#page=2) · [446](https://archive.org/download/02079467.cn/02079467.cn.pdf#page=2) · [447](https://archive.org/details/02079467.cn) · [448](https://archive.org/details/02079467.cn) · [449](https://archive.org/details/02079467.cn) | — |
 | 450–459 | [450](https://archive.org/details/02079467.cn) · [451](https://archive.org/download/02079468.cn/02079468.cn.pdf#page=2) · [452](https://archive.org/download/02079468.cn/02079468.cn.pdf#page=2) · [453](https://archive.org/details/02079468.cn) · [454](https://archive.org/download/02079469.cn/02079469.cn.pdf#page=2) · [455](https://archive.org/download/02079469.cn/02079469.cn.pdf#page=2) · [456](https://archive.org/download/02079469.cn/02079469.cn.pdf#page=2) · [457](https://archive.org/download/02079469.cn/02079469.cn.pdf#page=2) · [458](https://archive.org/download/02079469.cn/02079469.cn.pdf#page=2) · [459](https://archive.org/details/02079469.cn) | — |
@@ -308,7 +309,7 @@
 | 卷 | 年份 | 原书目录 | 正文影印 | 已有年页 |
 |---:|---|---|---|---|
 | 119 | 420—423年 | [第 90 页](https://archive.org/download/02079398.cn/02079398.cn.pdf#page=90) | [第 67 分册](https://archive.org/download/02079464.cn/02079464.cn.pdf#page=50) | [420年](ce-0401-0500/ce-0420.md)至[423年](ce-0401-0500/ce-0423.md)（4页） |
-| 120 | 424—427年 | [第 90 页](https://archive.org/download/02079398.cn/02079398.cn.pdf#page=90) | [第 68 分册](https://archive.org/download/02079465.cn/02079465.cn.pdf#page=2) | — |
+| 120 | 424—427年 | [第 90 页](https://archive.org/download/02079398.cn/02079398.cn.pdf#page=90) | [第 68 分册](https://archive.org/download/02079465.cn/02079465.cn.pdf#page=2) | [424年](ce-0401-0500/ce-0424.md)（1页） |
 | 121 | 428—430年 | [第 91 页](https://archive.org/download/02079398.cn/02079398.cn.pdf#page=91) | [第 68 分册](https://archive.org/details/02079465.cn) | — |
 | 122 | 431—435年 | [第 91 页](https://archive.org/download/02079398.cn/02079398.cn.pdf#page=91) | [第 69 分册](https://archive.org/download/02079466.cn/02079466.cn.pdf#page=2) | — |
 | 123 | 436—441年 | [第 91 页](https://archive.org/download/02079398.cn/02079398.cn.pdf#page=91) | [第 69 分册](https://archive.org/details/02079466.cn) | — |
